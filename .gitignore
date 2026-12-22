@@ -1,0 +1,17 @@
+venv312/
+venv_torch/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+backend/datasets/seed_images/
+backend/datasets/wheat_quality/
+backend/datasets/*_quality/
+backend/models/*_s1.pt
+backend/models/*_s2.pt
+backend/models/*_10pct*.pt
+backend/models/byol_*.pt
+backend/models/quality_results.csv
+.DS_Store
+Thumbs.db

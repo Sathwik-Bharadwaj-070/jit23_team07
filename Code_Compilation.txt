@@ -1,0 +1,17 @@
+BACKEND
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate        # Windows
+# source venv/bin/activate   # macOS/Linux
+pip install -r requirements.txt
+python app.py
+```
+FRONTEND
+
+In a second terminal:
+```bash
+cd frontend
+npm install
+npm run dev
+```
